@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component with routing setup for Dashboard, Transactions, and Predictions pages, including theme provider, authentication flow, and profile setup modal integration.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profile management, transaction CRUD operations, aggregated data fetching, AI insights retrieval, and data deletion with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with authentication controls, theme switcher, mobile menu, and navigation links to all main pages with active state highlighting.",
+  "frontend/src/components/Footer.tsx": "Simple footer component with branding attribution and link to caffeine.ai.",
+  "frontend/src/components/LoadingScreen.tsx": "Full-screen loading indicator displayed during app initialization.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup requiring name and optional email, preventing dismissal until completed.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard page displaying financial overview with income/expense cards, charts (bar chart for income vs expenses, pie chart for category breakdown), and recent transactions list using proper TransactionType enum comparisons.",
+  "frontend/src/pages/Transactions.tsx": "Transaction management page with add/delete functionality, search and filter capabilities, and comprehensive transaction list using proper TransactionType enum values from the backend interface.",
+  "frontend/src/pages/Predictions.tsx": "AI predictions and insights page showing forecasted expenses, savings rate, trend charts, personalized recommendations, anomaly alerts, and explainability section describing how the AI works.",
+  "frontend/src/lib/utils.ts": "Utility functions including className merger and Indonesian Rupiah currency formatter.",
+  "frontend/src/index.css": "Global styles with OKLCH-based design system featuring blue-purple primary color scheme optimized for finance application with proper light and dark mode support."
+}
